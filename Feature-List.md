@@ -8,7 +8,7 @@
 * Able to delete post/picture/comment
 * Ability to add to an album 
 * Have comments on it, that can be deleted . 
-* 
+
 
 # Gamers(user)
 * Gamers can log in / out
