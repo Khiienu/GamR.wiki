@@ -17,6 +17,7 @@
 * Gamers can log in / out
 * Albums and photos belong to the gamer who posted/created 
 * All comments are written by a gamer
+* Will display the pictures and albums that the user created
 
 # Comments 
 * Ability to comment on someone elses post/ including your own 
