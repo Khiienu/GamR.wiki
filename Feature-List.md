@@ -1,6 +1,6 @@
 # Home Page
-* 
 * Login/out button, navbar, etc
+* shows a variety of pictures posted from random users
 
 # Photos 
 * Caption for photo that user can upload with picture, and can edit after posted.
@@ -14,6 +14,7 @@
 * Gamers can log in / out
 * Albums and photos belong to the gamer who posted/created 
 * All comments are written by a gamer
+
 
 
 # Albums
